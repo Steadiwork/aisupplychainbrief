@@ -1,0 +1,185 @@
+{
+ "num": 22,
+ "date": "2026-12-04",
+ "title": "The agent will use every permission you give it",
+ "short_title": "The agent will use every permission you give it",
+ "hook": "More than 500 Coupa customers now use its Navi AI agents, and custom-agent use grew 118% from August to October, the company said December 2. Procurement agents are moving from suggesting to doing, so the useful question for buyers is no longer whether to use one, but what each one is allowed to do on its own.",
+ "intro": "Four stories announced between November 28 and December 2, across procurement, logistics and warehousing, including one memory warning for anyone whose parts list contains a chip. Every item links to the original source; summaries are our own.",
+ "inside": [
+  "Procurement agents move into production",
+  "DRAM buyers get about half of what they ask for",
+  "Augment raises $100M for freight agents",
+  "Robots start folding fashion returns"
+ ],
+ "email_top_story": "Coupa said December 2 that more than 500 customers now use its Navi AI agents and that custom-agent use grew 118% from August to October; customers report requisition cycles up to 50% shorter (Coupa-reported). At re:Invent, AWS showed agents that can buy select software within customer-set spending limits, with every transaction logged. Why it matters: procurement agents are starting to act, not just suggest, so buyers should set their permissions first.",
+ "email_steps": [
+  "List your 10 most repetitive buying tasks with weekly volume and minutes each, and pick one to pilot.",
+  "Before any agent goes live, write down what it may do alone, what needs approval, and its dollar limit."
+ ],
+ "stories": [
+  {
+   "top": true,
+   "h": "Coupa says 500+ customers now use its procurement agents, as AWS lets agents buy software",
+   "sum": "More than 500 customers, and custom-agent use up 118% in three months. Coupa said on December 2 that more than 500 customers now use its Navi AI agents, and that consumption of custom agents grew 118% from August to October. Customers running the agents in production report requisition cycles up to 50% shorter and sourcing cycles up to 40% faster; those are Coupa-reported figures, not independent measurements. Votorantim built a custom negotiation agent that Coupa says cut preparation time by 75%. Coupa pitches agents that act within guardrails the business sets, with a person in the loop for high-risk tasks. Two days earlier, at re:Invent on November 30, AWS showed AWS Marketplace features that let AI agents buy select software within spending limits the customer sets, with every transaction auditable in CloudTrail; in its conversational agent mode, a human confirms every purchase. Why it matters: agents are moving from recommending to acting, and, as Coupa's CTO put it, \"an agent will use every permission it's given.\" Decide those permissions before a vendor default decides them for you.",
+   "so": "Before your team switches on any buying agent, write down what it may do alone, what needs your approval, and the dollar limit where it has to stop and ask.",
+   "so_short": "Before any buying agent goes live, write down what it may do alone, what needs approval, and its dollar limit.",
+   "next": [
+    "List your 10 most repetitive buying tasks (requisition follow-ups, quote chasing, PO changes, supplier record cleanup) with weekly volume and minutes per item, and pick one to pilot.",
+    "Ask your source-to-pay vendor in writing which agents are generally available today, what data each one reads, and which actions need a human approval.",
+    "Draft a one-page agent permission sheet: actions allowed alone, actions that need approval, a dollar cap per transaction, and who reviews the activity log each week."
+   ],
+   "prompt": "You are a procurement operations analyst helping a buyer decide which task to hand to an AI agent first. Inputs, anonymized (no supplier or employee names): one row per recurring buying task: task name, weekly volume, average minutes per item, error or rework rate (percent or unknown), systems touched (ERP, email, supplier portal, spreadsheet), whether it moves money or commits the company (yes/no), current approval rule.\n[PASTE TABLE]\n1) Calculate weekly hours per task (volume x minutes / 60) and rank tasks by hours. Show your math for the first row.\n2) Rate each task's risk as low, medium or high: high if it moves money, commits the company or changes supplier master data.\n3) Recommend the best first pilot: high hours, low risk, clear inputs. Give a one-line reason.\n4) For that task, draft a permission line: what the agent may do alone, what needs approval, and a suggested dollar cap based only on the data I gave.\nOutput: a table with columns task, weekly hours, risk, rework rate, pilot fit (yes/no); then the pilot pick and permission line. Keep it under 300 words. Anonymized data only. List any missing or inconsistent data instead of guessing.",
+   "src": [
+    [
+     "Coupa (Dec 2)",
+     "https://www.coupa.com/newsroom/coupa-sees-accelerated-agentic-ai-adoption-driving-real-business-outcomes/",
+     "Company announcement"
+    ],
+    [
+     "AWS Marketplace blog (re:Invent 2026)",
+     "https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/",
+     "Company announcement"
+    ],
+    [
+     "AWS Partner Network blog (re:Invent 2026)",
+     "https://aws.amazon.com/blogs/apn/whats-new-for-aws-partners-at-reinvent-2026/",
+     "Company announcement"
+    ],
+    [
+     "Futurum on Coupa's announcement (Dec 3)",
+     "https://futurumgroup.com/insights/coupas-navi-agents-cross-the-pilot-to-production-threshold/",
+     "Independent reporting"
+    ],
+    [
+     "The Stack on re:Invent day 1 (Nov 30)",
+     "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/",
+     "Independent reporting"
+    ]
+   ],
+   "cat": "Procurement",
+   "audience": "Buyers",
+   "img": "img/procurement-3.webp",
+   "alt": "Flat illustration of a shopping cart of boxes and a chip, next to a cursor and a checkout button",
+   "tags": [
+    "AI agents",
+    "agentic commerce",
+    "AI adoption"
+   ],
+   "lens": "AI in supply chain"
+  },
+  {
+   "h": "Micron says DRAM buyers are getting about half of what they ask for, with 2027 tighter",
+   "sum": "About half. That is how much of their requested DRAM volume customers can get this year, Kota Nosaka, president of Micron Memory Japan, told Nikkei in an interview published November 28. He expects supply and demand in 2027 and 2028 to be tighter than in 2026, driven mainly by AI demand, even with the Hiroshima plant running around the clock; equipment for a new building there is due to start moving in during the second half of 2028. Taiwan's TechNews, carrying a MoneyDJ report on the interview, said Micron's 2027 supply is reportedly sold out.",
+   "so": "Find the assemblies in your bills of material that contain DRAM, and ask each supplier what share of your 2027 volume is secured, not just quoted.",
+   "so_short": "Find the DRAM in your bills of material and ask suppliers what share of 2027 volume is secured, not just quoted.",
+   "src": [
+    [
+     "Nikkei (Nov 28, Japanese, subscription)",
+     "https://www.nikkei.com/article/DGXZQOUB1637F0W6A111C2000000/",
+     "Independent reporting"
+    ],
+    [
+     "DIGITIMES (Nov 30)",
+     "https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html",
+     "Independent reporting"
+    ],
+    [
+     "TechNews / MoneyDJ (Nov 30, Chinese)",
+     "https://technews.tw/2026/11/30/micron-hiroshima-factory-full-production-dram-supply-demand-tighten-2027",
+     "Independent reporting"
+    ]
+   ],
+   "cat": "Procurement",
+   "audience": "Materials managers",
+   "img": "img/procurement-10.webp",
+   "alt": "Flat illustration of a handheld computer, a blank price tag, a bar chart, and a stack of chips",
+   "tags": [
+    "data centers",
+    "memory",
+    "lead times"
+   ],
+   "lens": "Supply chain for AI"
+  },
+  {
+   "h": "Augment raises $100 million for Augie, an AI agent that books loads and chases PODs",
+   "sum": "Revenue up 20-fold since the start of 2026, by the company's own count. Augment announced a $100 million Series B led by Generation Investment Management on December 1, bringing its total funding to $210 million, to expand Augie, an AI agent that handles quoting, load booking, carrier communications, shipment tracking and proof-of-delivery collection across phone, email, portals and enterprise systems. The customer results are self-reported: Armstrong Transport Group says its reps manage two to three times as many loads each, and Nolan Transportation Group says tracking actions fell 55%. Augment did not disclose revenue figures or a valuation, FreightWaves reported.",
+   "so": "If a vendor pitches a freight agent, ask for before-and-after numbers on your own lanes: loads per rep and tracking touches per load, measured the same way both times.",
+   "so_short": "Pitched a freight agent? Ask for loads per rep and tracking touches per load on your lanes, before and after.",
+   "src": [
+    [
+     "Augment (Dec 1)",
+     "https://www.goaugment.com/blog/augment-100m-series-b",
+     "Company announcement"
+    ],
+    [
+     "Generation Investment Management (Dec 1)",
+     "https://www.generationim.com/our-thinking/news/augment-raises-100-million-series-b-to-scale-supply-chain-s-leading-agentic-ai-platform",
+     "Company announcement"
+    ],
+    [
+     "FreightWaves (Dec 1)",
+     "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+     "Independent reporting"
+    ],
+    [
+     "Transport Topics (Dec 2026)",
+     "https://www.ttnews.com/articles/augment-raises-100m-logistics",
+     "Independent reporting"
+    ]
+   ],
+   "cat": "Logistics",
+   "audience": "Logistics leads",
+   "img": "img/logistics-5.webp",
+   "alt": "Flat illustration of a monitor showing truck routes, a dot calendar and a bar chart",
+   "tags": [
+    "AI agents",
+    "freight",
+    "funding"
+   ],
+   "lens": "AI in supply chain"
+  },
+  {
+   "h": "Dual-arm robots start folding live fashion returns at MS Direct in Switzerland",
+   "sum": "Receive, assess, fold, sort: the returns bench now has robot arms. Sereact, MS Direct and BESTSECRET said on November 30 that the first AI-powered dual-arm stations are handling live BESTSECRET fashion returns at MS Direct's facility in St. Gallen, the first phase of a planned 25-station rollout. MS Direct connected the stations to its existing conveyors and warehouse management system, and Sereact says its models keep learning from the live returns. The partners published no throughput or accuracy figures.",
+   "so": "If returns are your messiest flow, ask any robot vendor for grading accuracy on your own SKUs and what happens to the items a station can't handle.",
+   "so_short": "Automating returns? Ask for grading accuracy on your own SKUs and the plan for items a station can't handle.",
+   "src": [
+    [
+     "Sereact (Nov 30)",
+     "https://sereact.ai/posts/ms-direct-and-bestsecret-start-live-operations",
+     "Company announcement"
+    ],
+    [
+     "Intralogistics & Automation News (Dec 1)",
+     "https://intralognews.com/en/news/news-bf461fb6bd987abacb4e/",
+     "Independent reporting"
+    ],
+    [
+     "Logistics Innovation (Dec 2026)",
+     "https://www.logisticsinnovation.org/en/logistics/logistics-4.0-digital/3531-ms-direct-ai-robot-mode-returns-st.-gallen",
+     "Independent reporting"
+    ]
+   ],
+   "cat": "Warehousing",
+   "audience": "Warehouse managers",
+   "img": "img/warehousing-2.webp",
+   "alt": "Flat illustration of a robot arm above a conveyor of boxes, with a scanner gate",
+   "tags": [
+    "robotics",
+    "warehouse automation",
+    "returns"
+   ],
+   "lens": "AI in supply chain"
+  }
+ ],
+ "tip": {
+  "role": "Buyers",
+  "title": "Have AI turn a vague request into an RFQ every supplier quotes the same way",
+  "how": "A lot of quote-comparison pain starts before the RFQ goes out: \"about 500, standard finish, ASAP\" gets you five quotes for five slightly different things. Paste the anonymized request into your approved AI tool and have it draft a numbered scope, a quote format every supplier must fill in, and the questions you still need answered. You own the requirements; the AI just makes sure everyone is answering the same question.",
+  "prompt": "You are a senior buyer turning an internal request into a clear request for quotation. Inputs, anonymized (codes instead of company, customer and supplier names): item description, drawing or spec reference, quantities and quantity breaks, annual volume, required delivery date, ship-to region, quality or certification requirements, packaging and labeling needs, preferred Incoterms and payment terms, and the original request text.\n[PASTE REQUEST AND FACTS]\n1) Rewrite the request as a numbered RFQ scope: one requirement per line, each one testable.\n2) Build a quote response table every supplier must fill in: unit price at each quantity break, tooling or setup cost, MOQ, lead time in weeks, Incoterms, quote validity, payment terms, and exceptions taken.\n3) List every vague or missing requirement as a question for the requester (for example \"standard finish\" or \"ASAP\").\n4) Flag any requirement that names one brand or source and could limit competition.\nOutput: the numbered scope, the response table as blank columns, then the open questions and flags. Keep it under 300 words. Anonymized data only. List any missing or inconsistent data instead of guessing.",
+  "next": {
+   "text": "Want the longer version? The free sample's \"RFQ draft builder\" prompt takes it from scope to a ready-to-send RFQ",
+   "url": "https://steadiwork.gumroad.com/l/isdzan"
+  }
+ }
+}
