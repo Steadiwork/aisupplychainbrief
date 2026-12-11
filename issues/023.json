@@ -1,0 +1,199 @@
+{
+ "num": 23,
+ "date": "2026-12-11",
+ "title": "Better forecasts for the steady sellers",
+ "short_title": "Better forecasts for the steady sellers",
+ "hook": "Infor says Eagle Foods' AI demand forecasting pilot improved forecast accuracy by 20% to 25%, and the company plans to roll the tool out across its products by April. The pilot did better on high- and steady-demand products than on seasonal ones, so planners should check where a new tool earns its keep before trusting it everywhere.",
+ "intro": "Five stories reported between December 8 and December 10, across planning, manufacturing, warehousing and procurement, including one on power equipment for an AI data center. Every item links to the original source; summaries are our own.",
+ "inside": [
+  "Eagle Foods pilots AI demand forecasting",
+  "Harding+ reports 60% fewer out-of-stocks",
+  "Tokuyama puts AI production planning into full operation",
+  "A humanoid robot tries palletizing",
+  "An AI data center pre-buys four transformers"
+ ],
+ "email_top_story": "Eagle Foods piloted an AI demand forecasting tool built with Infor; Infor says forecast accuracy improved by 20% to 25%. The pilot did better on high- and steady-demand products than on seasonal or limited-time items, and the company plans full rollout by April. Why it matters: a better statistical baseline gives planners less fixing to do, but only if you know which products the tool handles well.",
+ "email_steps": [
+  "Split items into high, steady and intermittent or seasonal demand, and measure forecast error for each group separately.",
+  "Compare the AI baseline with your current forecast on the same history before you roll it out."
+ ],
+ "stories": [
+  {
+   "top": true,
+   "h": "Eagle Foods pilots AI demand forecasting and plans a rollout by April",
+   "sum": "Better on the steady sellers, weaker on the holiday spike. Eagle Foods, owner of Helper and Eagle Brand condensed milk, has been piloting an AI forecasting tool built with Infor, Business Insider reported on December 8. The model forecasts each product-by-customer-location combination from past shipping, purchasing and seasonal demand data. Infor says the pilot improved demand forecast accuracy by 20% to 25%; that figure comes from the vendor. The pilot covered high-demand, steady-demand and some intermittent items such as seasonal or limited-time products across three business units. Eagle Foods' supply chain chief, Rob Miller, said the tool showed more capability on high- and steady-demand products, while seasonal items were harder: their sales can reflect one customer ordering for a promotion. Planners still meet sales teams to add promotions and events. Miller expects full implementation by April. Why it matters: a better baseline means less time fixing the forecast and more on the inventory and service decisions that depend on it. But an average accuracy gain can hide the items where the model struggles.",
+   "so": "Before you trust a new forecasting tool, split your items by demand pattern and measure forecast error for each group, so you know where the AI baseline helps and where planners still need to override it.",
+   "so_short": "Split items by demand pattern and measure forecast error per group before trusting a new AI forecasting tool.",
+   "next": [
+    "Group your items into high, steady and intermittent or seasonal demand, then calculate forecast error and bias for each group over the last 6 to 12 months.",
+    "Back-test the AI or statistical baseline against your current forecast on the same history, group by group, before any rollout.",
+    "Agree with sales which seasonal and promotional items stay planner-reviewed, and record the reason for each override so you can check later whether it helped."
+   ],
+   "prompt": "You are a demand planning analyst checking where a forecasting tool helps before a rollout. Inputs, anonymized (item codes instead of product or customer names), one row per item per period: item code, demand pattern (high, steady, intermittent, seasonal), period, statistical or AI baseline forecast, final forecast used (after planner overrides), actual demand.\n[PASTE TABLE]\n1) For each demand pattern group, calculate forecast error (sum of absolute errors divided by sum of actuals) and bias for the baseline and for the final forecast. Show your math for the first group.\n2) Compare baseline and final forecast within each group, and say whether planner overrides improved accuracy.\n3) List the groups and items where the baseline did worse than the final forecast, ranked by error gap.\n4) Recommend which groups can use the baseline as-is and which still need planner review.\nOutput: a table with columns demand pattern, items, baseline error, final error, baseline bias, final bias, overrides helped (yes/no); then the recommendations. Keep it under 300 words. Anonymized data only. List any missing or inconsistent data instead of guessing.",
+   "src": [
+    [
+     "Infor customer story",
+     "https://www.infor.com/customer-stories/eagle-foods-forecasting",
+     "Company announcement"
+    ],
+    [
+     "Business Insider (Dec 8)",
+     "https://www.businessinsider.com/eagle-foods-uses-ai-to-improve-demand-forecasting-2026-12",
+     "Independent reporting"
+    ],
+    [
+     "Pivot News (Dec 9)",
+     "https://pivotnews.ai/five/eagle-foods-expands-ai-demand-forecasting-after-pilot",
+     "Independent reporting"
+    ]
+   ],
+   "cat": "Planning",
+   "audience": "Planners",
+   "img": "img/planning-2.webp",
+   "alt": "Flat illustration of a network of nodes above stacks of boxes, with a small bar chart",
+   "tags": [
+    "forecasting",
+    "AI adoption"
+   ],
+   "lens": "AI in supply chain"
+  },
+  {
+   "h": "Harding+ says AI-led planning cut out-of-stocks 60% while stock fell 10%",
+   "sum": "Fewer empty shelves, and less stock to get there. Cruise retailer Harding+, with more than 300 shops on 75 ships, said on December 9 that out-of-stocks are down 60% more than three years into its partnership with planning software firm Dataviva, while like-for-like stock holding is 10% lower than in 2024. AI-led planning now covers 95% of its supply routes, and teams follow more than 90% of its recommendations; the figures are company-reported.",
+   "so": "Track how often planners accept the system's replenishment suggestions, and treat low adherence as a signal to fix the model or the data before judging its results.",
+   "so_short": "Track how often planners accept replenishment suggestions; low adherence means fix the model or data first.",
+   "src": [
+    [
+     "Dataviva case study",
+     "https://www.dataviva.com/case-studies/cruise-retail-supply-chain/",
+     "Company announcement"
+    ],
+    [
+     "Harding+ via TRBusiness (Dec 9)",
+     "https://www.trbusiness.com/regional-news/international/harding-cuts-out-of-stocks-by-60-through-ai-led-planning/286541",
+     "Independent reporting"
+    ],
+    [
+     "Moodie Davitt Report (Dec 10)",
+     "https://moodiedavittreport.com/harding-hails-power-of-ai-led-planning-in-driving-supply-efficiency/",
+     "Independent reporting"
+    ]
+   ],
+   "cat": "Planning",
+   "audience": "Supply chain managers",
+   "img": "img/planning-7.webp",
+   "alt": "Flat illustration of boxes moving on arrows from a warehouse to three destinations",
+   "tags": [
+    "forecasting",
+    "AI adoption"
+   ],
+   "lens": "AI in supply chain"
+  },
+  {
+   "h": "Tokuyama puts AI production and filling planning into full operation",
+   "sum": "About 90% less planning time, by the companies' own estimate. Tokuyama and software firm ALGO ARTIS said on December 10 that an AI and optimization system for planning PVC production and filling is now in full operation at Tokuyama's plant in Shunan, Japan. It writes experienced planners' rules into the system, proposes plans and pulls data from several files into one place. The 90% figure assumes the system becomes established; in validation, optimized plans showed the potential to cut product changeovers by at least 10%.",
+   "so": "Write down the rules your experienced planners use before you automate planning, because those rules are what the system will run on.",
+   "so_short": "Write down the rules your experienced planners use before automating planning; the system will run on them.",
+   "src": [
+    [
+     "Tokuyama / ALGO ARTIS release (Dec 10, Japanese)",
+     "https://www.algo-artis.com/news/261210/",
+     "Company announcement"
+    ],
+    [
+     "Tokuyama release PDF (Dec 10, Japanese)",
+     "https://www.tokuyama.co.jp/news/pdf/2026121001_Release.pdf",
+     "Company announcement"
+    ],
+    [
+     "AI.info (Dec 9)",
+     "https://ai.info/news/tokuyama-ai-pvc-production-planning",
+     "Independent reporting"
+    ]
+   ],
+   "cat": "Manufacturing",
+   "audience": "Operations and plant managers",
+   "img": "img/manufacturing-4.webp",
+   "alt": "Flat illustration of a robot arm installing a server into racks on a conveyor",
+   "tags": [
+    "manufacturing capacity",
+    "AI adoption"
+   ],
+   "lens": "AI in supply chain"
+  },
+  {
+   "h": "LOXXESS tests a humanoid robot on palletizing, with an AMR moving the pallets",
+   "sum": "One robot stacks the crates, another one drives the pallet away. Contract logistics provider LOXXESS said on December 8 that it has started testing a Ubtech Cruzr S2 humanoid robot on palletizing at its site in Bor, Czech Republic. The humanoid picks filled small load carriers from a transfer station and stacks them on a pallet, and a PUDU MP2000 autonomous mobile robot brings empty pallets and takes full ones to shipping. LOXXESS picked palletizing because it is repetitive and hard on people; no throughput or cost results were given.",
+   "so": "If you trial a humanoid, start with one repetitive task and measure units per hour and interventions against the people doing it today.",
+   "so_short": "Trialing a humanoid? Start with one repetitive task and measure units per hour and interventions against today's process.",
+   "src": [
+    [
+     "LOXXESS (Dec 8)",
+     "https://www.loxxess.com/en/press-releases/loxxess-is-testing-humanoid-robotics-for-palletizing-tasks/",
+     "Company announcement"
+    ],
+    [
+     "Logistics Innovation (Dec 8)",
+     "https://www.logisticsinnovation.org/en/logistics/intralogistics/3597-loxxess-tests-humanoid-robot-during-palletizing",
+     "Independent reporting"
+    ],
+    [
+     "MM Logistik (German)",
+     "https://www.mm-logistik.vogel.de/loxxess-testet-humanoiden-roboter-palettierung-bor-a-a734da8291eb5c361f5b2cb6fa9fb376/",
+     "Independent reporting"
+    ]
+   ],
+   "cat": "Warehousing",
+   "audience": "Warehouse managers",
+   "img": "img/warehousing-3.webp",
+   "alt": "Flat illustration of a forklift carrying stacked boxes beside pallet racks and a warehouse loading dock",
+   "tags": [
+    "robotics",
+    "warehouse automation"
+   ],
+   "lens": "AI in supply chain"
+  },
+  {
+   "h": "Datagrid pays up front for four transformers to lock in its AI data center grid connection",
+   "sum": "Paid in full before construction starts. Datagrid said on December 9 that it signed an agreement with grid operator Transpower to build a substation for its planned 300 MW AI data center campus at Makarewa, New Zealand. Datagrid had already paid in full for the substation's major equipment, including four high-voltage power transformers, under a pre-purchase agreement signed in July 2026. The first transformer is due for commissioning in late 2027 and the full substation by 2028; Datagrid says grid connection has become the main constraint on new AI data center capacity.",
+   "so": "For long-lead grid equipment, ask early whether pre-buying or reserving a production slot is an option, and who carries the cost if the project slips.",
+   "so_short": "For long-lead grid equipment, ask early about pre-buying or reserving a slot, and who pays if the project slips.",
+   "src": [
+    [
+     "Datagrid (Dec 9)",
+     "https://www.datagrid.nz/pr1-rc/datagrid-signs-agreement-with-transpower-to-deliver-grid-connection-for-its-300mw-clean-ai-data-centre-in-southland",
+     "Company announcement"
+    ],
+    [
+     "DCD (Dec 9)",
+     "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/",
+     "Independent reporting"
+    ],
+    [
+     "Transformer Magazine",
+     "https://transformer-magazine.com/news/datagrid-signs-four-transformer-substation-agreement/",
+     "Independent reporting"
+    ]
+   ],
+   "cat": "Procurement",
+   "audience": "Buyers",
+   "img": "img/procurement-5.webp",
+   "alt": "Flat illustration of a rising bar chart beside a blank purchase-order sheet",
+   "tags": [
+    "data centers",
+    "lead times"
+   ],
+   "lens": "Supply chain for AI"
+  }
+ ],
+ "tip": {
+  "role": "Planners",
+  "title": "Have AI check whether your planner overrides made the forecast better",
+  "how": "Every planner has changed a forecast because sales was sure about a promotion, and some of those changes help while others quietly add error. Export a few months of history with the statistical baseline, the final forecast after overrides and actual demand, swap names for codes, and have your approved AI tool compare error and bias before and after the overrides, by item group and by who or what drove them. You may find overrides help on promotions and hurt on steady items, which tells you where to keep overriding and where to leave the baseline alone.",
+  "prompt": "You are a demand planning analyst measuring whether planner overrides improve forecast accuracy (forecast value added). Inputs, anonymized (codes instead of product, customer and employee names), one row per item per period: item code, item group, period, statistical baseline forecast, final forecast after override, actual demand, override reason (promo, customer input, supply limit, other, or blank if no override).\n[PASTE TABLE]\n1) Flag rows where the final forecast differs from the baseline, and treat those as overrides.\n2) For each item group and each override reason, calculate absolute error and bias for the baseline and for the final forecast. Show your math for the first group.\n3) Mark each group and reason as overrides helped, hurt or made little difference, based only on the numbers.\n4) List the three item groups where overrides hurt most, ranked by added error.\nOutput: a table with columns item group, override reason, overrides (count), baseline error, final error, baseline bias, final bias, verdict; then the top three groups to review. Keep it under 300 words. Anonymized data only. List any missing or inconsistent data instead of guessing.",
+  "next": {
+   "text": "Next step: see how teams use AI for demand forecasting",
+   "url": "/use-cases/demand-forecasting.html"
+  }
+ }
+}
