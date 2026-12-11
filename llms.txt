@@ -2,7 +2,7 @@
 
 > AI Supply Chain Brief: a free weekly newsletter, out every Friday, with one practical AI move for supply chain jobs, curated by a working buyer.
 
-The free weekly (every Friday) email newsletter published at steadiwork.github.io/aisupplychainbrief, with a use-case directory, guides and a prompt kit. Not affiliated with other newsletters or posts that use a similar name. Every news item links to its public source. All worked examples in the guides use fictional data. Updated 2026-12-04.
+The free weekly (every Friday) email newsletter published at steadiwork.github.io/aisupplychainbrief, with a use-case directory, guides and a prompt kit. Not affiliated with other newsletters or posts that use a similar name. Every news item links to its public source. All worked examples in the guides use fictional data. Updated 2026-12-11.
 
 ## About
 
@@ -56,6 +56,7 @@ The free weekly (every Friday) email newsletter published at steadiwork.github.i
 
 ## Newsletter issues
 
+- [Issue #23: Better forecasts for the steady sellers](https://steadiwork.github.io/aisupplychainbrief/issues/023.html) (2026-12-11)
 - [Issue #22: The agent will use every permission you give it](https://steadiwork.github.io/aisupplychainbrief/issues/022.html) (2026-12-04)
 - [Issue #21: Signed AI server prices aren't staying signed](https://steadiwork.github.io/aisupplychainbrief/issues/021.html) (2026-11-27)
 - [Issue #20: Your carrier's AI checks the bill first](https://steadiwork.github.io/aisupplychainbrief/issues/020.html) (2026-11-20)
